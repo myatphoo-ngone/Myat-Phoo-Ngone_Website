@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+   <link rel="stylesheet" 
+   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+ <title>Camping Produts Sale</title>
+</head>
+<body>
+
+    <!-- nav bar -->
+    <nav id="nav">
+        <!-- logo -->
+        <div class="logo">
+            <h1>MyPremium</h1>
+        </div>
+        <!-- menu -->
+        <div class="nav-menu">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="features.html">Features</a>
+                </li>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+                <li>
+                    <a href="review.html">Review</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+                <li>
+                    <a href="cart.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="" style="width: 20px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+
+            <a href="sign_up.html" class="signup-btn">Sign Up</a>
+        </div>
+
+        <button id="mobile-nav-btn" class="mobile-menu-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon-color">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+
+        <div id="mobile-nav" class="mobile-menu">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="features.html">Features</a>
+                </li>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+                <li>
+                    <a href="review.html">Review</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+                <li>
+                    <a href="cart.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="" style="width: 20px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+
+            <a href="sign_up.html" class="signup-btn">Sign Up</a>
+        </div> 
+    </nav>  
+    <main class="cart-page">
+    <div class="cart-items">
+      <div class="cart-header">
+        <span>Product</span>
+        <span>Price</span>
+        <span>Qty</span>
+        <span>Total</span>
+      </div>
+
+      <!-- item 1 -->
+      <div class="cart-item">
+        <div class="product">
+          <div class="product-img"><img src="assets/img/camera5.jpg" alt="camera5"></div>
+          <div class="product-name">Camera</div>
+        </div>
+        <div class="price">$700.95</div>
+        <div class="qty">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+        </div>
+        <div class="total">$700.95</div>
+      </div>
+
+      <!-- item 2 -->
+      <div class="cart-item">
+        <div class="product">
+          <div class="product-img"><img src="assets/img/flashlight5.jpg" alt="flashlight5"></div>
+          <div class="product-name">FlashLight</div>
+        </div>
+        <div class="price">$186.95</div>
+        <div class="qty">
+          <button>-</button>
+          <span>2</span>
+          <button>+</button>
+        </div>
+        <div class="total">373.9</div>
+      </div>
+
+       <!-- item 3 -->
+      <div class="cart-item">
+        <div class="product">
+          <div class="product-img"><img src="assets/img/sneaker3.jpg" alt="sneaker3"></div>
+          <div class="product-name">Hikiing Boot</div>
+        </div>
+        <div class="price">$88.95</div>
+        <div class="qty">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+        </div>
+        <div class="total">$88.95</div>
+      </div>
+
+       <!-- item 4 -->
+      <div class="cart-item">
+        <div class="product">
+          <div class="product-img"><img src="assets/img/backpack.jpg" alt="backpack"></div>
+          <div class="product-name">Backpack</div>
+        </div>
+        <div class="price">$275.99</div>
+        <div class="qty">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+        </div>
+        <div class="total">$275.99</div>
+      </div>
+
+       <!-- item 5 -->
+      <div class="cart-item">
+        <div class="product">
+          <div class="product-img"><img src="assets/img/chair3.jpg" alt="chair3"></div>
+          <div class="product-name">Camping Chair</div>
+        </div>
+        <div class="price">$261.95</div>
+        <div class="qty">
+          <button>-</button>
+          <span>2</span>
+          <button>+</button>
+        </div>
+        <div class="total">523.9</div>
+      </div>
+    </div>
+
+      <aside class="order-summary">
+      <h3>Order Summary</h3>
+      <div class="summary-line"><span>Total</span><span>--------</span></div>
+      <div class="summary-line"><span>Delivery</span><span>--------</span></div>
+      <div class="summary-line"><span>Tax</span><span>--------</span></div>
+      <div class="summary-line"><span>SubTotal</span><span>--------</span></div>
+     <button class="checkout-btn" id="checkoutbtn" onclick="checkout()">CHECKOUT</button> 
+    
+    </aside>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-logo">MyPremium</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="review.html">Review</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacyandpolicy.html">Privacy & Policy</a>
+        </div>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.google.com/"><i class="fab fa-google"></i></a>
+          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2025 MyPremium. All rights reserved.
+        </div>
+      </footer>
+
+      <script type="text/javascript" src="./js/nav.js"></script>
+      <script>
+        const checkout =()=>{
+            confirm("Checkout Successfull")?alert("OK"):alert("no")
+        }
+
+       let checkoutbtn = document.getElementById('checkoutbtn')
+       console.log(checkoutbtn)
+       checkoutbtn.addEventListener('click',()=>{
+          if(cinfirm('Checkout Successful')){
+            alert("OK")
+            window.location.href='index.html';
+          }
+          else{
+            alert("no")
+          }
+       })
+      </script>
+
+
+  </body>
+</html>
